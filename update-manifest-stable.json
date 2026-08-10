@@ -4,13 +4,13 @@
   "product": "finethica-platform",
   "published_at": "2026-08-10T00:00:00Z",
   "release_notes": [
-    "Configurato automaticamente il canale ufficiale degli aggiornamenti FinEthica.",
-    "Migliorata la distribuzione Windows per rendere gli aggiornamenti successivi automatici e più semplici.",
-    "Consolidata la modalità di sola lettura del catalogo strumenti per gli utenti Platform."
+    "Abilitato l'accesso al catalogo strumenti centrale nell'applicazione installata.",
+    "Migliorata l'affidabilita' del primo collegamento dopo un periodo di inattivita'.",
+    "Consolidata la modalita' di sola lettura dedicata agli utenti Platform."
   ],
   "schema_version": 1,
-  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.2/FinEthica-Platform-Setup-0.1.2.exe",
-  "sha256": "404668d729b8a9dace64d664946fd08b9d9c5f3c1fa045fc58b3fac47cce9fd1",
-  "size": 82132991,
-  "version": "0.1.2"
+  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.3/FinEthica-Platform-Setup-0.1.3.exe",
+  "sha256": "42e2682381357e044016940ccd641bd5a106d0f8a160e1af44b9fae1da5873a0",
+  "size": 82164495,
+  "version": "0.1.3"
 }
