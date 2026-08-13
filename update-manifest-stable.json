@@ -2,15 +2,16 @@
   "channel": "stable",
   "policy": "optional",
   "product": "finethica-platform",
-  "published_at": "2026-08-13T17:59:41Z",
+  "published_at": "2026-08-13T19:06:20Z",
   "release_notes": [
+    "Corretto l'aggiornamento del database locale sulle installazioni esistenti.",
     "Migliorato l'accesso al catalogo strumenti centrale.",
     "Aggiunto il controllo globale dei limiti di clienti e portafogli su tutti i dispositivi autorizzati.",
     "Aggiunta nelle Impostazioni la visualizzazione dell'utilizzo della licenza."
   ],
   "schema_version": 1,
-  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.5/FinEthica-Platform-Setup-0.1.5.exe",
-  "sha256": "fe22f4fa4abf552a8c82c960f8f28daed4f0844adbf682ca985f2b68d9aa2c87",
-  "size": 84972798,
-  "version": "0.1.5"
+  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.6/FinEthica-Platform-Setup-0.1.6.exe",
+  "sha256": "c5554aa3e6445c4191235e64b5e369c7179c565441d8b4fec4bbc723a217724f",
+  "size": 84974580,
+  "version": "0.1.6"
 }
