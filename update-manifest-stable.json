@@ -1,17 +1,17 @@
 {
   "channel": "stable",
-  "policy": "optional",
+  "policy": "recommended",
   "product": "finethica-platform",
-  "published_at": "2026-08-13T20:41:19Z",
+  "published_at": "2026-08-14T00:00:00Z",
   "release_notes": [
-    "Corretto il recupero delle installazioni rimaste in uno stato parzialmente migrato.",
-    "Migliorato l'accesso al catalogo strumenti centrale.",
-    "Aggiunto il controllo globale dei limiti di clienti e portafogli su tutti i dispositivi autorizzati.",
-    "Aggiunta nelle Impostazioni la visualizzazione dell'utilizzo della licenza."
+    "Migliorata la gestione dei limiti globali per clienti e portafogli.",
+    "I pulsanti di creazione sono attenuati quando il limite e' raggiunto o superato e mostrano un messaggio esplicativo senza aprire inutilmente il modulo.",
+    "Il controllo delle quote resta applicato in modo autorevole dal backend.",
+    "Migliorata l'affidabilita' del collegamento al Catalog API centrale negli ambienti PostgreSQL configurati."
   ],
   "schema_version": 1,
-  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.7/FinEthica-Platform-Setup-0.1.7.exe",
-  "sha256": "e175a05bd0a4f23059647a2b1265812de652a9d591b9637d922c7a534439bf6e",
-  "size": 84977288,
-  "version": "0.1.7"
+  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.8/FinEthica-Platform-Setup-0.1.8.exe",
+  "sha256": "795e66bbf57f22f28fe71d55f9f9e3164a297f0693fa8f60a87c3a363b1b78b5",
+  "size": 84977775,
+  "version": "0.1.8"
 }
