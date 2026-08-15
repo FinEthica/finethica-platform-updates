@@ -2,17 +2,14 @@
   "channel": "stable",
   "policy": "recommended",
   "product": "finethica-platform",
-  "published_at": "2026-08-14T00:00:00Z",
+  "published_at": "2026-08-15T00:00:00Z",
   "release_notes": [
-    "Migliorata la gestione visiva dei limiti Clienti e Portafogli, con avvisi più chiari e richiudibili.",
-    "Riorganizzata la barra laterale per rendere Impostazioni ed Esci più facili da trovare.",
-    "Migliorata l'esperienza di aggiornamento, con riavvio automatico più affidabile al termine dell'installazione.",
-    "Introdotta l'amministrazione centralizzata del Catalog per gli utenti autorizzati.",
-    "Migliorate l'affidabilità e la sicurezza della comunicazione con i servizi centrali."
+    "Migliorata l'esperienza durante l'aggiornamento automatico.",
+    "La Platform ora riutilizza correttamente la schermata già aperta durante il riavvio, evitando finestre duplicate o falsi messaggi di indisponibilità."
   ],
   "schema_version": 1,
-  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.9/FinEthica-Platform-Setup-0.1.9.exe",
-  "sha256": "4e4130a7aeaf841c0ab26d87ed4ee583b541081e41ee8ad86823aa9d9ffd21d1",
-  "size": 85009154,
-  "version": "0.1.9"
+  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.10/FinEthica-Platform-Setup-0.1.10.exe",
+  "sha256": "fb1c129ebd48e78f41ec9dce3b98cc3d6afc61e3ac23edd84b8587fafba56026",
+  "size": 85007630,
+  "version": "0.1.10"
 }
