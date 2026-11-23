@@ -1,0 +1,16 @@
+{
+  "channel": "beta",
+  "policy": "optional",
+  "product": "finethica-platform",
+  "published_at": "2026-11-23T21:56:15Z",
+  "release_notes": [
+    "Corretto il filtro delle organizzazioni abilitate a FinEthica Platform.",
+    "Ottimizzata la scheda Strumenti finanziari con layout a quattro colonne.",
+    "Migliorata la visualizzazione in sola lettura per gli utenti non amministratori."
+  ],
+  "schema_version": 1,
+  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.12/FinEthica-Platform-Setup-0.1.12.exe",
+  "sha256": "7979b9dc393470736c8fadfd410a268dceeb878134157bd865c6ad87f53554e4",
+  "size": 89921351,
+  "version": "0.1.12"
+}
