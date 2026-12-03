@@ -1,16 +1,17 @@
 {
   "channel": "beta",
-  "policy": "optional",
+  "policy": "recommended",
   "product": "finethica-platform",
-  "published_at": "2026-11-23T21:56:15Z",
+  "published_at": "2026-12-03T11:47:17Z",
   "release_notes": [
-    "Corretto il filtro delle organizzazioni abilitate a FinEthica Platform.",
-    "Ottimizzata la scheda Strumenti finanziari con layout a quattro colonne.",
-    "Migliorata la visualizzazione in sola lettura per gli utenti non amministratori."
+    "Il modulo Anagrafiche introduce i Prospect, la protezione delle registrazioni e lo storico dei rapporti di consulenza.",
+    "Aggiunta la categoria documentale Preventivi e migliorato il salvataggio progressivo delle anagrafiche e delle note.",
+    "Disponibili sei temi cromatici con preferenza locale per Organization.",
+    "Migliorate grafica e operatività della Platform; consolidate le correzioni pre-release su fiscalità, FX, Registro, portafogli, migrazioni e Catalogo."
   ],
   "schema_version": 1,
-  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.12/FinEthica-Platform-Setup-0.1.12.exe",
-  "sha256": "7979b9dc393470736c8fadfd410a268dceeb878134157bd865c6ad87f53554e4",
-  "size": 89921351,
-  "version": "0.1.12"
+  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.29/FinEthica-Platform-Setup-0.1.29.exe",
+  "sha256": "754fc2f5381f6954292b7f976ee7708eb808221942572fb7df624abce06e09ec",
+  "size": 89782662,
+  "version": "0.1.29"
 }
