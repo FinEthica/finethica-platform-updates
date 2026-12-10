@@ -2,16 +2,16 @@
   "channel": "beta",
   "policy": "recommended",
   "product": "finethica-platform",
-  "published_at": "2026-12-03T11:47:17Z",
+  "published_at": "2026-12-10T13:23:09Z",
   "release_notes": [
-    "Il modulo Anagrafiche introduce i Prospect, la protezione delle registrazioni e lo storico dei rapporti di consulenza.",
-    "Aggiunta la categoria documentale Preventivi e migliorato il salvataggio progressivo delle anagrafiche e delle note.",
-    "Disponibili sei temi cromatici con preferenza locale per Organization.",
-    "Migliorate grafica e operatività della Platform; consolidate le correzioni pre-release su fiscalità, FX, Registro, portafogli, migrazioni e Catalogo."
+    "Dashboard più rapida, con caricamento progressivo di grafici e approfondimenti e avvisi più compatti.",
+    "Apertura più veloce degli elenchi Portafogli e Anagrafiche, con caricamento dei dettagli su richiesta.",
+    "Grafici più fluidi durante l’uso del puntatore e scorrimento più leggero nelle tabelle estese di Strumenti e Registro.",
+    "Scorrimento automatico alla scheda di creazione in Registro, Anagrafiche e Portafogli."
   ],
   "schema_version": 1,
-  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.29/FinEthica-Platform-Setup-0.1.29.exe",
-  "sha256": "754fc2f5381f6954292b7f976ee7708eb808221942572fb7df624abce06e09ec",
-  "size": 89782662,
-  "version": "0.1.29"
+  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.31/FinEthica-Platform-Setup-0.1.31.exe",
+  "sha256": "37933e3cc1cdb87b995f3bc653562cf237969b63774ce3124b5a4f23156e834a",
+  "size": 90036953,
+  "version": "0.1.31"
 }
