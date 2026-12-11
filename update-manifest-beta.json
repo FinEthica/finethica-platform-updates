@@ -2,16 +2,17 @@
   "channel": "beta",
   "policy": "recommended",
   "product": "finethica-platform",
-  "published_at": "2026-12-10T13:23:09Z",
+  "published_at": "2026-12-11T10:21:18Z",
   "release_notes": [
-    "Dashboard più rapida, con caricamento progressivo di grafici e approfondimenti e avvisi più compatti.",
-    "Apertura più veloce degli elenchi Portafogli e Anagrafiche, con caricamento dei dettagli su richiesta.",
-    "Grafici più fluidi durante l’uso del puntatore e scorrimento più leggero nelle tabelle estese di Strumenti e Registro.",
-    "Scorrimento automatico alla scheda di creazione in Registro, Anagrafiche e Portafogli."
+    "**Dashboard.** La navigazione resta disponibile durante il caricamento. Attese, errori e nuovi tentativi sono gestiti nella singola scheda. Tabelle e grafici riservano il proprio spazio e lo storico patrimoniale si carica quando entra in vista.",
+    "**Elenco Portafogli.** Tornando alla pagina, la Platform può riusare fino a 20 minuti l’ultima fotografia ancora valida dello stesso contesto. Dopo 60 secondi verifica i dati in background e segnala l’aggiornamento. Le modifiche che incidono sui dati invalidano la fotografia.",
+    "**Apertura dei dettagli.** Selezionando una riga, la scheda si allinea vicino al bordo superiore della pagina. Le anteprime dei portafogli singoli e aggregati conservano l’allineamento mentre arrivano i dati. Lo scorrimento rispetta gli header fissi, le azioni dell’utente e la preferenza di movimento ridotto.",
+    "**Strumenti finanziari.** Corretto un errore intermittente di rendering nel grafico drawdown.",
+    "**Accesso e dispositivi.** I messaggi di autorizzazione indicano il motivo e la prossima azione. Suite Admin può ricevere nome del computer, sistema operativo e versione dell’app durante la verifica del dispositivo."
   ],
   "schema_version": 1,
-  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.31/FinEthica-Platform-Setup-0.1.31.exe",
-  "sha256": "37933e3cc1cdb87b995f3bc653562cf237969b63774ce3124b5a4f23156e834a",
-  "size": 90036953,
-  "version": "0.1.31"
+  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.33/FinEthica-Platform-Setup-0.1.33.exe",
+  "sha256": "ff62f87ec27b826b5bad3a73892140660a21571e4d6c7073f43b2d503d8bc218",
+  "size": 90042193,
+  "version": "0.1.33"
 }
