@@ -2,17 +2,18 @@
   "channel": "beta",
   "policy": "recommended",
   "product": "finethica-platform",
-  "published_at": "2026-12-11T10:21:18Z",
+  "published_at": "2026-12-11T23:11:18Z",
   "release_notes": [
-    "**Dashboard.** La navigazione resta disponibile durante il caricamento. Attese, errori e nuovi tentativi sono gestiti nella singola scheda. Tabelle e grafici riservano il proprio spazio e lo storico patrimoniale si carica quando entra in vista.",
-    "**Elenco Portafogli.** Tornando alla pagina, la Platform può riusare fino a 20 minuti l’ultima fotografia ancora valida dello stesso contesto. Dopo 60 secondi verifica i dati in background e segnala l’aggiornamento. Le modifiche che incidono sui dati invalidano la fotografia.",
-    "**Apertura dei dettagli.** Selezionando una riga, la scheda si allinea vicino al bordo superiore della pagina. Le anteprime dei portafogli singoli e aggregati conservano l’allineamento mentre arrivano i dati. Lo scorrimento rispetta gli header fissi, le azioni dell’utente e la preferenza di movimento ridotto.",
-    "**Strumenti finanziari.** Corretto un errore intermittente di rendering nel grafico drawdown.",
-    "**Accesso e dispositivi.** I messaggi di autorizzazione indicano il motivo e la prossima azione. Suite Admin può ricevere nome del computer, sistema operativo e versione dell’app durante la verifica del dispositivo."
+    "Un secondo avvio attende che la Platform sia pronta. I messaggi distinguono l'avvio in corso, l'arresto e le porte occupate.",
+    "L'aggiornamento verifica che il runtime precedente sia terminato prima di sostituire i file. Il Setup gestisce anche la chiusura in corso con gli updater delle Beta 0.1.31 e 0.1.33.",
+    "La Platform rileva una build incompleta prima di aprire il database e indica come riparare l'installazione in loco.",
+    "Il portafoglio personale riunisce i rapporti individuali e le quote documentate dei rapporti condivisi, anche con un solo rapporto o con rapporti cessati. La situazione patrimoniale comprende lo storico delle titolarità.",
+    "I grafici TWR e MWR mostrano in MAX la base grafica iniziale quando è documentata e il rendimento successivo è disponibile. I rendimenti canonici e i CSV mantengono i valori originali.",
+    "Sono inclusi i correttivi della Beta 0.1.33 per Dashboard, Portafogli, Strumenti, apertura dei dettagli e autorizzazione dei dispositivi."
   ],
   "schema_version": 1,
-  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.33/FinEthica-Platform-Setup-0.1.33.exe",
-  "sha256": "ff62f87ec27b826b5bad3a73892140660a21571e4d6c7073f43b2d503d8bc218",
-  "size": 90042193,
-  "version": "0.1.33"
+  "setup_url": "https://github.com/FinEthica/finethica-platform-updates/releases/download/v0.1.34/FinEthica-Platform-Setup-0.1.34.exe",
+  "sha256": "bd2a381a73ba3a446ba9d1822b2c82a129d265a7296b54f35743d1e115eca2b8",
+  "size": 90070964,
+  "version": "0.1.34"
 }
